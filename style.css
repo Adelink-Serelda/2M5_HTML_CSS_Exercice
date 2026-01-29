@@ -1,0 +1,71 @@
+* {
+  font-family: helvetica;
+}
+
+#contour {
+  border: solid red 5px;
+  margin: 100px 400px 100px 400px;
+  padding: 5px 30px 30px 30px;
+  justify-content: center;
+}
+
+.contenu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 15px 0 30px 0;
+  grid-column-gap: 50px;
+  grid-row-gap: 1em;
+}
+
+#formation {
+  grid-column: 1/3;
+}
+
+#sommaire {
+  border: solid rgb(45, 221, 192) 2px;
+  border-radius: 15px;
+  background-color: rgb(164, 223, 213);
+  box-shadow: -2px 2px 2em aqua;
+  grid-column: 3 / 3;
+  display: flexbox;
+  justify-content: center;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+.logo {
+  text-align: center;
+}
+
+.illustration {
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  color: green;
+}
+
+h2 {
+  text-align: center;
+}
+
+span {
+  font-family: "Times New Roman", Times, serif;
+  color: green;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+}
+
+.liste {
+  font-size: 14px;
+  line-height: 24px;
+}
